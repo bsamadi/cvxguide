@@ -66,7 +66,7 @@ where $P$ is a positive definite matrix. It can also be defined as:
 
 # Generalized inequalities
 
-*Definition. Proper code:* A cone is proper if it is closed (contains its
+*Definition. Proper cone:* A cone is proper if it is closed (contains its
 boundary), solid (has nonempty interior) and pointed (contains no lines).
 
 The nonnegative orthant of $\mathbb{R}^n$, $\{x|x\in\mathbb{R}^n,x_i\geq 0,
